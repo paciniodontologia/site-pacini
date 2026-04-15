@@ -7,9 +7,7 @@ export default function Footer() {
       <div className="container-site section-padding pb-10">
         <div className="grid md:grid-cols-4 gap-12 md:gap-8">
           <div className="md:col-span-1">
-            <span className="font-display font-semibold text-xl text-white tracking-wide">
-              PACINI<span className="text-gold-600">.</span>
-            </span>
+            <img src="/img/logo-pacini-light.png" alt="Pacini Odontologia" className="h-10 w-auto" />
             <p className="mt-4 text-sm leading-relaxed text-warm-400">
               Atendimento odontológico domiciliar em Curitiba para idosos, acamados e pacientes que precisam de cuidado especial.
             </p>

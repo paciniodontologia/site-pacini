@@ -19,15 +19,8 @@ export default function Navbar() {
   return (
     <nav className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${scrolled ? 'bg-white/90 backdrop-blur-md shadow-sm' : 'bg-transparent'}`}>
       <div className="container-site flex items-center justify-between h-16 md:h-20 px-5 md:px-8">
-        <Link to="/" className="flex items-center gap-2">
-          <svg width="32" height="32" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <circle cx="50" cy="38" r="22" stroke="#D4A94D" strokeWidth="7" fill="none"/>
-            <path d="M50 16 C30 16 20 30 20 42 C20 54 30 60 50 60" stroke="#D4A94D" strokeWidth="7" strokeLinecap="round" fill="none"/>
-            <line x1="50" y1="55" x2="50" y2="88" stroke="#D4A94D" strokeWidth="7" strokeLinecap="round"/>
-          </svg>
-          <span className="font-display font-semibold text-lg tracking-wide text-warm-800">
-            PACINI<span className="text-gold-600">.</span>
-          </span>
+        <Link to="/" className="flex items-center">
+          <img src="/img/logo-pacini.png" alt="Pacini Odontologia" className="h-10 md:h-12 w-auto" />
         </Link>
 
         <div className="hidden md:flex items-center gap-8">
