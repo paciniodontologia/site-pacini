@@ -1,1 +1,53 @@
-@import "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    color: #33312A;
+    background: #FAFAF8;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Sora', sans-serif;
+  }
+}
+
+@layer components {
+  .btn-gold {
+    @apply inline-flex items-center gap-2 bg-gold-400 text-white font-display font-medium 
+           px-6 py-3 rounded-full transition-all duration-300 
+           hover:bg-gold-500 hover:shadow-lg hover:shadow-gold-400/20;
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center gap-2 border border-warm-300 text-warm-700 font-display font-medium 
+           px-6 py-3 rounded-full transition-all duration-300 
+           hover:border-gold-400 hover:text-gold-600;
+  }
+
+  .section-padding {
+    @apply py-20 md:py-28 px-5 md:px-8;
+  }
+
+  .container-site {
+    @apply max-w-6xl mx-auto;
+  }
+
+  .label-small {
+    @apply text-xs font-display font-medium tracking-wider-custom uppercase text-gold-400;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
