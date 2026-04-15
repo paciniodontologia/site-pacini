@@ -23,8 +23,8 @@ export default function Sobre() {
                 está acontecendo. O Dr. Hélcio decidiu ir até essas pessoas.
               </p>
             </div>
-            <div className="bg-warm-200 rounded-3xl aspect-[4/5] flex items-center justify-center">
-              <span className="text-warm-400 font-display text-sm">Foto do Dr. Hélcio</span>
+            <div className="rounded-3xl overflow-hidden shadow-lg shadow-warm-900/10">
+              <img src="/img/perfil-helcio.jpg" alt="Dr. Hélcio Pacini" className="w-full h-auto object-cover" loading="eager" />
             </div>
           </div>
         </div>
@@ -37,20 +37,20 @@ export default function Sobre() {
               <h2 className="font-display font-semibold text-xl text-warm-900 mb-4">
                 Formação e experiência
               </h2>
-              <div className="space-y-4 text-sm text-warm-500 leading-relaxed">
+              <div className="space-y-4 text-lg text-warm-600 leading-relaxed">
                 <p>Graduado em Odontologia com formação complementar em atendimento a pacientes com necessidades especiais.</p>
                 <p>Experiência em odontologia hospitalar, atendimento domiciliar home care e acompanhamento odontológico em instituições de longa permanência.</p>
-                <p>Atua com equipamentos portáteis que permitem realizar no domicílio os mesmos procedimentos disponíveis em consultório — cirurgias, próteses, restaurações, canal, limpeza, diagnóstico por imagem.</p>
+                <p>Atua com equipamentos portáteis que permitem realizar no domicílio os mesmos procedimentos disponíveis em consultório: cirurgias, próteses, restaurações, canal, limpeza, diagnóstico por imagem.</p>
               </div>
             </div>
             <div>
               <h2 className="font-display font-semibold text-xl text-warm-900 mb-4">
                 Por que atendimento domiciliar
               </h2>
-              <div className="space-y-4 text-sm text-warm-500 leading-relaxed">
-                <p>A maior parte dos dentistas não atende fora do consultório. Não por falta de técnica — por falta de estrutura, paciência e experiência com o perfil do paciente.</p>
+              <div className="space-y-4 text-lg text-warm-600 leading-relaxed">
+                <p>A maior parte dos dentistas não atende fora do consultório. Não por falta de técnica. Por falta de estrutura, paciência e experiência com o perfil do paciente.</p>
                 <p>Idosos com Parkinson, crianças com autismo, adultos com sequelas de AVC. Cada caso exige uma abordagem diferente. Tempo diferente. Linguagem diferente.</p>
-                <p>O Dr. Hélcio montou uma estrutura portátil completa justamente pra esses pacientes. O que muda não é só o endereço — é a forma de atender.</p>
+                <p>O Dr. Hélcio montou uma estrutura portátil completa justamente pra esses pacientes. O que muda não é só o endereço. É a forma de atender.</p>
               </div>
             </div>
           </div>
@@ -59,7 +59,7 @@ export default function Sobre() {
 
       <section className="section-padding bg-warm-50">
         <div className="container-site max-w-4xl">
-          <h2 className="font-display font-semibold text-2xl md:text-3xl text-warm-900 leading-tight mb-10">
+          <h2 className="font-display font-semibold text-3xl md:text-4xl text-warm-900 leading-tight mb-10">
             Equipamentos portáteis
           </h2>
           <div className="grid sm:grid-cols-2 md:grid-cols-3 gap-6">
@@ -72,8 +72,8 @@ export default function Sobre() {
               { title: 'EPIs e biossegurança', desc: 'Luvas, máscaras N95, gorros, aventais. Protocolo completo em cada visita.' },
             ].map((eq, i) => (
               <div key={i} className="bg-white rounded-xl p-5 border border-warm-100">
-                <h3 className="font-display font-medium text-warm-800 text-sm mb-2">{eq.title}</h3>
-                <p className="text-xs text-warm-400 leading-relaxed">{eq.desc}</p>
+                <h3 className="font-display font-semibold text-warm-800 text-lg mb-2">{eq.title}</h3>
+                <p className="text-lg text-warm-600 leading-relaxed">{eq.desc}</p>
               </div>
             ))}
           </div>
@@ -82,7 +82,7 @@ export default function Sobre() {
 
       <section className="section-padding bg-gold-50 border-y border-gold-100">
         <div className="container-site text-center max-w-2xl">
-          <h2 className="font-display font-semibold text-2xl md:text-3xl text-warm-900 leading-tight">
+          <h2 className="font-display font-semibold text-3xl md:text-4xl text-warm-900 leading-tight">
             Quer saber se o caso do seu familiar pode ser atendido em casa?
           </h2>
           <p className="mt-4 text-warm-500">

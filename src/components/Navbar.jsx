@@ -26,7 +26,7 @@ export default function Navbar() {
             <line x1="50" y1="55" x2="50" y2="88" stroke="#D4A94D" strokeWidth="7" strokeLinecap="round"/>
           </svg>
           <span className="font-display font-semibold text-lg tracking-wide text-warm-800">
-            PACINI<span className="text-gold-400">.</span>
+            PACINI<span className="text-gold-600">.</span>
           </span>
         </Link>
 
@@ -37,7 +37,7 @@ export default function Navbar() {
                 onMouseEnter={() => setDropOpen(true)}
                 onMouseLeave={() => setDropOpen(false)}>
                 <Link to={link.href}
-                  className="text-sm font-body text-warm-600 hover:text-gold-500 transition-colors flex items-center gap-1">
+                  className="text-base font-body text-warm-600 hover:text-gold-500 transition-colors flex items-center gap-1">
                   {link.label}
                   <svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M3 5l3 3 3-3" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/></svg>
                 </Link>
@@ -46,7 +46,7 @@ export default function Navbar() {
                     <div className="bg-white rounded-xl shadow-lg shadow-warm-900/5 border border-warm-100 py-2 min-w-[220px]">
                       {link.sub.map((s) => (
                         <Link key={s.href} to={s.href}
-                          className="block px-4 py-2.5 text-sm text-warm-600 hover:bg-warm-50 hover:text-gold-500 transition-colors">
+                          className="block px-4 py-2.5 text-base text-warm-600 hover:bg-warm-50 hover:text-gold-500 transition-colors">
                           {s.label}
                         </Link>
                       ))}
@@ -56,7 +56,7 @@ export default function Navbar() {
               </div>
             ) : (
               <Link key={link.label} to={link.href}
-                className={`text-sm font-body transition-colors ${location.pathname === link.href ? 'text-gold-500 font-medium' : 'text-warm-600 hover:text-gold-500'}`}>
+                className={`text-base font-body transition-colors ${location.pathname === link.href ? 'text-gold-500 font-medium' : 'text-warm-600 hover:text-gold-500'}`}>
                 {link.label}
               </Link>
             )
@@ -87,7 +87,7 @@ export default function Navbar() {
               </Link>
               {link.sub?.map((s) => (
                 <Link key={s.href} to={s.href}
-                  className="block py-2.5 pl-4 text-sm text-warm-500 border-b border-warm-50">
+                  className="block py-2.5 pl-4 text-base text-warm-500 border-b border-warm-50">
                   {s.label}
                 </Link>
               ))}

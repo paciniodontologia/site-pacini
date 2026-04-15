@@ -23,7 +23,7 @@ export default function Contato() {
             Fale com o Dr. Hélcio
           </h1>
           <p className="mt-6 text-warm-500 leading-relaxed max-w-2xl">
-            Preencha o formulário ou chame direto no WhatsApp. Descreva a situação do paciente —
+            Preencha o formulário ou chame direto no WhatsApp. Descreva a situação do paciente.
             onde ele está, o que está sentindo, qual a dificuldade de ir ao consultório. O retorno
             é rápido.
           </p>
@@ -41,14 +41,14 @@ export default function Contato() {
                     <path d="M13 20l4 4 10-10" stroke="#D4A94D" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"/>
                   </svg>
                   <h3 className="font-display font-semibold text-warm-900">Mensagem enviada</h3>
-                  <p className="mt-2 text-sm text-warm-500">A conversa foi aberta no WhatsApp. O Dr. Hélcio retorna em breve.</p>
+                  <p className="mt-2 text-base text-warm-600">A conversa foi aberta no WhatsApp. O Dr. Hélcio retorna em breve.</p>
                 </div>
               ) : (
                 <div className="bg-warm-50 rounded-2xl p-8 border border-warm-100">
                   <h2 className="font-display font-semibold text-xl text-warm-900 mb-6">Enviar mensagem</h2>
                   <form onSubmit={handleSubmit} className="space-y-4">
                     <div>
-                      <label htmlFor="nome" className="block text-sm font-display font-medium text-warm-700 mb-1.5">
+                      <label htmlFor="nome" className="block text-base font-display font-medium text-warm-700 mb-1.5">
                         Seu nome
                       </label>
                       <input id="nome" type="text" required value={form.nome}
@@ -58,7 +58,7 @@ export default function Contato() {
                         placeholder="Maria da Silva" />
                     </div>
                     <div>
-                      <label htmlFor="telefone" className="block text-sm font-display font-medium text-warm-700 mb-1.5">
+                      <label htmlFor="telefone" className="block text-base font-display font-medium text-warm-700 mb-1.5">
                         Telefone com DDD
                       </label>
                       <input id="telefone" type="tel" required value={form.telefone}
@@ -68,7 +68,7 @@ export default function Contato() {
                         placeholder="(41) 99999-0000" />
                     </div>
                     <div>
-                      <label htmlFor="mensagem" className="block text-sm font-display font-medium text-warm-700 mb-1.5">
+                      <label htmlFor="mensagem" className="block text-base font-display font-medium text-warm-700 mb-1.5">
                         Descreva a situação do paciente
                       </label>
                       <textarea id="mensagem" rows="4" required value={form.mensagem}
@@ -80,7 +80,7 @@ export default function Contato() {
                     <button type="submit" className="btn-gold w-full justify-center">
                       Enviar pelo WhatsApp
                     </button>
-                    <p className="text-xs text-warm-400 text-center">
+                    <p className="text-base text-warm-600 text-center">
                       O formulário abre o WhatsApp com sua mensagem preenchida.
                     </p>
                   </form>
@@ -104,15 +104,15 @@ export default function Contato() {
               <div>
                 <h2 className="font-display font-semibold text-xl text-warm-900 mb-4">Região de atendimento</h2>
                 <p className="text-warm-500 leading-relaxed">{ADDRESS}</p>
-                <p className="mt-2 text-sm text-warm-400">
+                <p className="mt-2 text-base text-warm-600">
                   Colombo, São José dos Pinhais, Araucária, Campo Largo, Almirante Tamandaré e Pinhais.
                 </p>
               </div>
 
               <div>
                 <h2 className="font-display font-semibold text-xl text-warm-900 mb-4">Horário de atendimento</h2>
-                <p className="text-warm-500">Segunda a sábado — 8h às 18h</p>
-                <p className="mt-1 text-sm text-warm-400">Urgências odontológicas: consultar disponibilidade pelo WhatsApp.</p>
+                <p className="text-warm-500">Segunda a sábado, 8h às 18h</p>
+                <p className="mt-1 text-base text-warm-600">Urgências odontológicas: consultar disponibilidade pelo WhatsApp.</p>
               </div>
             </div>
           </div>

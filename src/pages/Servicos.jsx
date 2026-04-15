@@ -23,8 +23,8 @@ export default function Servicos() {
             {SERVICOS_DATA.map((srv, i) => (
               <div key={i} className="bg-warm-50 rounded-2xl p-6 border border-warm-100 hover:border-gold-200 transition-all duration-300">
                 <span className="font-display text-3xl font-light text-gold-300">0{i + 1}</span>
-                <h2 className="mt-3 font-display font-semibold text-lg text-warm-900">{srv.title}</h2>
-                <p className="mt-2 text-sm text-warm-500 leading-relaxed">{srv.desc}</p>
+                <h2 className="mt-3 font-display font-semibold text-xl text-warm-900">{srv.title}</h2>
+                <p className="mt-2 text-lg text-warm-600 leading-relaxed">{srv.desc}</p>
               </div>
             ))}
           </div>
@@ -39,18 +39,18 @@ export default function Servicos() {
                 <h2 className="font-display font-semibold text-xl text-warm-900">
                   Equipamento portátil completo
                 </h2>
-                <p className="mt-4 text-sm text-warm-500 leading-relaxed">
+                <p className="mt-4 text-lg text-warm-600 leading-relaxed">
                   Compressor silencioso isento de óleo, seringa tríplice, sugador, fotopolimerizador,
                   ultrassom para raspagem, instrumentais esterilizados em autoclave. Tudo transportado
                   até o local do atendimento.
                 </p>
-                <p className="mt-3 text-sm text-warm-500 leading-relaxed">
+                <p className="mt-3 text-lg text-warm-600 leading-relaxed">
                   Todo material descartável é selado e aberto na frente do paciente ou familiar.
                   O protocolo de biossegurança segue as normas do CRO-PR.
                 </p>
               </div>
-              <div className="bg-warm-100 rounded-2xl aspect-video flex items-center justify-center">
-                <span className="text-warm-400 font-display text-sm">Foto dos equipamentos</span>
+              <div className="rounded-2xl overflow-hidden">
+                <img src="/img/equipamento.jpg" alt="Dr. Hélcio com equipamento odontológico portátil" className="w-full h-auto object-cover" loading="lazy" />
               </div>
             </div>
           </div>
@@ -59,7 +59,7 @@ export default function Servicos() {
 
       <section className="section-padding bg-warm-800">
         <div className="container-site text-center max-w-2xl">
-          <h2 className="font-display font-semibold text-2xl md:text-3xl text-white leading-tight">
+          <h2 className="font-display font-semibold text-3xl md:text-4xl text-white leading-tight">
             Precisa de um procedimento específico?
           </h2>
           <p className="mt-4 text-warm-400 leading-relaxed">

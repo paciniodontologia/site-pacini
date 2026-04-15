@@ -29,8 +29,8 @@ function HomeCareIndex() {
                   {data.title}
                 </h2>
                 <p className="mt-1 text-sm text-gold-500 font-display">{data.subtitle}</p>
-                <p className="mt-4 text-sm text-warm-500 leading-relaxed">{data.description}</p>
-                <span className="inline-flex items-center gap-1 mt-4 text-sm font-display font-medium text-gold-500 group-hover:text-gold-600">
+                <p className="mt-4 text-lg text-warm-600 leading-relaxed">{data.description}</p>
+                <span className="inline-flex items-center gap-1 mt-4 text-base font-display font-medium text-gold-500 group-hover:text-gold-600">
                   Ver detalhes
                   <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
                     <path d="M5 3l4 4-4 4"/>
@@ -44,7 +44,7 @@ function HomeCareIndex() {
 
       <section className="section-padding bg-warm-800">
         <div className="container-site text-center max-w-2xl">
-          <h2 className="font-display font-semibold text-2xl md:text-3xl text-white leading-tight">
+          <h2 className="font-display font-semibold text-3xl md:text-4xl text-white leading-tight">
             Não tem certeza se o caso do seu familiar se encaixa?
           </h2>
           <p className="mt-4 text-warm-400 leading-relaxed">
@@ -69,7 +69,7 @@ function HomeCareDetail({ tipo }) {
     <>
       <section className="pt-28 pb-16 md:pt-36 md:pb-20 px-5 md:px-8 bg-warm-50">
         <div className="container-site max-w-4xl">
-          <Link to="/home-care" className="inline-flex items-center gap-1 text-sm text-warm-400 hover:text-gold-500 transition-colors mb-6">
+          <Link to="/home-care" className="inline-flex items-center gap-1 text-base text-warm-600 hover:text-gold-500 transition-colors mb-6">
             <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
               <path d="M9 11l-4-4 4-4"/>
             </svg>
@@ -120,8 +120,8 @@ function HomeCareDetail({ tipo }) {
                     'Avaliação no local com apresentação do plano',
                     'Tratamento no domicílio conforme aprovação da família',
                   ].map((step, i) => (
-                    <li key={i} className="flex gap-3 text-sm text-warm-600">
-                      <span className="font-display font-medium text-gold-400 shrink-0">0{i + 1}</span>
+                    <li key={i} className="flex gap-3 text-base text-warm-600">
+                      <span className="font-display font-medium text-gold-600 shrink-0">0{i + 1}</span>
                       {step}
                     </li>
                   ))}
@@ -134,7 +134,7 @@ function HomeCareDetail({ tipo }) {
 
       <section className="section-padding bg-gold-50 border-y border-gold-100">
         <div className="container-site text-center max-w-2xl">
-          <h2 className="font-display font-semibold text-2xl md:text-3xl text-warm-900 leading-tight">
+          <h2 className="font-display font-semibold text-3xl md:text-4xl text-warm-900 leading-tight">
             Agendar avaliação para {data.title.toLowerCase()}
           </h2>
           <p className="mt-4 text-warm-500">
@@ -153,10 +153,10 @@ function HomeCareDetail({ tipo }) {
             {otherKeys.map((key) => (
               <Link key={key} to={`/home-care/${key}`}
                 className="group bg-warm-50 rounded-xl p-5 border border-warm-100 hover:border-gold-200 transition-all">
-                <h3 className="font-display font-medium text-warm-800 text-sm group-hover:text-gold-600 transition-colors">
+                <h3 className="font-display font-semibold text-warm-800 text-lg group-hover:text-gold-600 transition-colors">
                   {HOME_CARE_DATA[key].title}
                 </h3>
-                <p className="mt-1 text-xs text-warm-400">{HOME_CARE_DATA[key].subtitle}</p>
+                <p className="mt-1 text-base text-warm-600">{HOME_CARE_DATA[key].subtitle}</p>
               </Link>
             ))}
           </div>

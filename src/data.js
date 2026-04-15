@@ -2,7 +2,9 @@ export const WHATSAPP_NUMBER = '5541985052040'
 export const WHATSAPP_LINK = `https://wa.me/${WHATSAPP_NUMBER}?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20odontol%C3%B3gica%20domiciliar.`
 export const PHONE = '(41) 98505-2040'
 export const EMAIL = 'contato@pacinidental.com.br'
-export const ADDRESS = 'Curitiba e Região Metropolitana — PR'
+export const ADDRESS = 'R. Lamenha Lins, 266 - 10º andar (101/102) - Centro, Curitiba - PR, 80250-020'
+export const CNPJ = '55.800.574/0001-36'
+export const RAZAO_SOCIAL = 'Instituto Odontológico Pacini LTDA'
 
 export const NAV_LINKS = [
   { label: 'Início', href: '/' },
@@ -28,14 +30,13 @@ export const IDENTIFICATION_ICONS = [
   { id: 'down', label: 'Síndrome de Down' },
   { id: 'autismo', label: 'Autismo' },
   { id: 'pcd', label: 'PCD' },
-  { id: 'gestante', label: 'Gestantes' },
 ]
 
 export const HOME_CARE_DATA = {
   idosos: {
     title: 'Pacientes idosos',
     subtitle: 'Odontologia domiciliar para quem tem dificuldade de locomoção',
-    description: 'Próteses folgadas, dentes faltando, dor ao mastigar. Quando o idoso não consegue se alimentar direito, a saúde inteira é afetada. O estômago passa a fazer o trabalho dos dentes — gera azia, má digestão, perda de peso.',
+    description: 'Próteses folgadas, dentes faltando, dor ao mastigar. Quando o idoso não consegue se alimentar direito, a saúde inteira é afetada.',
     details: [
       'Adaptação e conserto de próteses no domicílio',
       'Tratamento de cáries e infecções sem deslocamento',
@@ -48,10 +49,10 @@ export const HOME_CARE_DATA = {
   especiais: {
     title: 'Pacientes especiais',
     subtitle: 'Quem precisa de mais calma, mais tempo e mais paciência',
-    description: 'Pacientes com condições neurológicas — congênitas ou adquiridas — precisam de um dentista que entenda o ritmo deles. O ambiente do consultório tradicional gera ansiedade, agitação e, na maioria das vezes, o tratamento nem acontece.',
+    description: 'Pacientes com condições neurológicas precisam de um dentista que entenda o ritmo deles. No consultório tradicional, a ansiedade impede o tratamento.',
     details: [
       'Atendimento no ambiente familiar, onde o paciente se sente seguro',
-      'Tempo de consulta sem pressa — o ritmo é do paciente',
+      'Tempo de consulta sem pressa. O ritmo é do paciente',
       'Experiência com Síndrome de Down, TEA, paralisia cerebral',
       'Pacientes com Esclerose Múltipla, ELA, sequelas de TCE',
       'Sedação consciente quando indicada',
@@ -61,7 +62,7 @@ export const HOME_CARE_DATA = {
   clinicas: {
     title: 'Clínicas de repouso',
     subtitle: 'Atendimento odontológico para ILPIs e casas de repouso',
-    description: 'A maioria das instituições de longa permanência não tem suporte odontológico. Transportar o idoso até um consultório é desgastante, caro e, em muitos casos, inviável. O Dr. Hélcio leva o consultório até a instituição.',
+    description: 'A maioria das ILPIs não tem suporte odontológico. Transportar o idoso até um consultório é inviável. O Dr. Hélcio leva o consultório até a instituição.',
     details: [
       'Avaliação de todos os residentes com relatório individual',
       'Cronograma de atendimento periódico',
@@ -74,7 +75,7 @@ export const HOME_CARE_DATA = {
   hospitalar: {
     title: 'Odontologia hospitalar',
     subtitle: 'Saúde bucal do paciente internado ou em cuidados paliativos',
-    description: 'Paciente internado com dor de dente não tem como esperar a alta. E a saúde bucal impacta diretamente a recuperação — sem mastigação adequada, a nutrição fica comprometida. Proteínas, fibras, alimentos sólidos deixam de fazer parte da dieta.',
+    description: 'Paciente internado com dor de dente não pode esperar a alta. Sem mastigação adequada, a nutrição fica comprometida e a recuperação atrasa.',
     details: [
       'Atendimento odontológico no leito hospitalar',
       'Suporte a pacientes em cuidados paliativos',
@@ -89,62 +90,62 @@ export const HOME_CARE_DATA = {
 export const SERVICOS_DATA = [
   {
     title: 'Cirurgias',
-    desc: 'Extrações simples e complexas, cirurgias de tecido mole, remoção de lesões. Realizadas com anestesia local e biossegurança completa no domicílio.',
+    desc: 'Extrações simples e complexas, remoção de lesões. Anestesia local e biossegurança completa no domicílio.',
   },
   {
     title: 'Próteses dentárias',
-    desc: 'Próteses totais, parciais, removíveis. Moldagem, ajuste e conserto feitos em casa — o paciente não precisa sair.',
+    desc: 'Próteses totais, parciais, removíveis. Moldagem, ajuste e conserto feitos em casa.',
   },
   {
     title: 'Periodontia',
-    desc: 'Tratamento de gengivas inflamadas, raspagem, controle de doença periodontal. Fundamental para idosos e pacientes com diabetes.',
+    desc: 'Tratamento de gengivas inflamadas, raspagem, controle de doença periodontal.',
   },
   {
     title: 'Endodontia',
-    desc: 'Tratamento de canal com equipamento portátil. Remove a infecção, elimina a dor e preserva o dente.',
+    desc: 'Tratamento de canal com equipamento portátil. Remove a infecção e preserva o dente.',
   },
   {
     title: 'Prevenção',
-    desc: 'Limpeza profissional, aplicação de flúor, orientação de higiene. A prevenção evita que problemas pequenos virem urgências.',
+    desc: 'Limpeza profissional, aplicação de flúor, orientação de higiene.',
   },
   {
     title: 'Diagnósticos',
-    desc: 'Avaliação clínica completa no domicílio. Identificação de cáries, lesões, problemas periodontais e necessidade de tratamento.',
+    desc: 'Avaliação clínica completa no domicílio. Identificação de cáries, lesões e problemas periodontais.',
   },
   {
     title: 'Dentística',
-    desc: 'Restaurações estéticas, tratamento de cáries, reconstrução de dentes fraturados. Mesmo padrão do consultório, na casa do paciente.',
+    desc: 'Restaurações estéticas, tratamento de cáries, reconstrução de dentes fraturados.',
   },
 ]
 
 export const FAQ_DATA = [
   {
     q: 'Quais procedimentos podem ser feitos em casa?',
-    a: 'Praticamente todos. Limpeza, restaurações, extrações, próteses, tratamento de canal, raspagem periodontal. Os equipamentos portáteis têm a mesma capacidade de um consultório fixo.',
+    a: 'Praticamente todos. Limpeza, restaurações, extrações, próteses, canal, raspagem. Os equipamentos portáteis têm a mesma capacidade de um consultório fixo.',
   },
   {
     q: 'É seguro como em consultório?',
-    a: 'Sim. Todo material é esterilizado em autoclave. Usamos EPIs completos e materiais descartáveis. O protocolo de biossegurança é o mesmo exigido pelo CRO.',
+    a: 'Sim. Material esterilizado em autoclave, descartáveis em cada atendimento, EPIs completos. Protocolo do CRO.',
   },
   {
     q: 'Qual a região de atendimento?',
-    a: 'Curitiba e região metropolitana — Colombo, São José dos Pinhais, Araucária, Campo Largo, Almirante Tamandaré e Pinhais.',
+    a: 'Curitiba e região metropolitana: Colombo, São José dos Pinhais, Araucária, Campo Largo, Almirante Tamandaré e Pinhais.',
   },
   {
     q: 'E se o paciente for agitado ou não colaborar?',
-    a: 'O Dr. Hélcio tem experiência com pacientes que precisam de mais tempo e paciência. O atendimento acontece no ritmo do paciente, no ambiente onde ele se sente seguro. Quando necessário, há opção de sedação consciente.',
+    a: 'O Dr. Hélcio tem experiência com esses casos. O atendimento acontece no ritmo do paciente, no ambiente onde ele se sente seguro. Há opção de sedação consciente quando necessário.',
   },
   {
     q: 'Atendem convênio?',
-    a: 'O atendimento é particular. Emitimos nota fiscal e recibo para reembolso, caso seu plano tenha essa opção.',
+    a: 'O atendimento é particular. Emitimos nota fiscal e recibo para reembolso.',
   },
   {
-    q: 'Quanto custa o atendimento domiciliar?',
-    a: 'O valor varia conforme o procedimento e a região. A avaliação inicial define o que precisa ser feito e o investimento envolvido. Entre em contato para saber mais.',
+    q: 'Quanto custa?',
+    a: 'O valor varia conforme o procedimento. A avaliação inicial define o que precisa ser feito e o investimento. Entre em contato para saber mais.',
   },
   {
     q: 'Preciso preparar algo em casa?',
-    a: 'Só precisamos de um espaço com boa iluminação, uma mesa e uma tomada. Levamos toda a estrutura — cadeira portátil, compressor, instrumentos, materiais.',
+    a: 'Só um espaço com boa iluminação, uma mesa e uma tomada. Levamos toda a estrutura: cadeira portátil, compressor, instrumentos, materiais.',
   },
 ]
 
@@ -152,16 +153,16 @@ export const DEPOIMENTOS = [
   {
     nome: 'Mariana C.',
     relacao: 'Filha de paciente',
-    texto: 'Meu pai tem 84 anos e não conseguia mais ir ao dentista. A prótese estava machucando, ele mal comia. O Dr. Hélcio veio em casa, resolveu em duas visitas. Meu pai voltou a comer carne.',
+    texto: 'Meu pai tem 84 anos e não conseguia mais ir ao dentista. A prótese machucava, ele mal comia. O Dr. Hélcio resolveu em duas visitas.',
   },
   {
     nome: 'Roberto S.',
     relacao: 'Filho de paciente',
-    texto: 'Minha mãe tem Alzheimer e qualquer mudança de ambiente deixa ela muito agitada. No consultório era impossível. Em casa, com o Dr. Hélcio, ela ficou calma. Ele teve toda a paciência que outros dentistas não tiveram.',
+    texto: 'Minha mãe tem Alzheimer. No consultório era impossível. Em casa, com o Dr. Hélcio, ela ficou calma. Paciência que outros não tiveram.',
   },
   {
     nome: 'Fernanda L.',
     relacao: 'Gestora de ILPI',
-    texto: 'Tínhamos 12 residentes sem acompanhamento odontológico porque nenhum dentista aceitava vir até aqui. O Dr. Hélcio montou um cronograma mensal. A diferença na qualidade de vida dos idosos foi visível em semanas.',
+    texto: '12 residentes sem acompanhamento odontológico porque nenhum dentista aceitava vir. O Dr. Hélcio montou um cronograma mensal. Diferença visível em semanas.',
   },
 ]
