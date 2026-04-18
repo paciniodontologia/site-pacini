@@ -3,13 +3,8 @@ import { Link } from 'react-router-dom'
 import { WHATSAPP_LINK, IDENTIFICATION_ICONS, HOME_CARE_DATA, FAQ_DATA, DEPOIMENTOS } from '../data'
 import { Accessibility, BedDouble } from 'lucide-react'
 
-const IdosoIcon = ({ size = 28, color = '#9A7025' }) => (
-  <svg width={size} height={size} viewBox="0 0 64 64" fill="none">
-    <circle cx="38" cy="10" r="7" fill={color}/>
-    <path d="M36 20c-2 0-4 1-5 3l-8 16c-1 2 0 4 2 5s4 0 5-2l5-10 0 12-10 14c-1 2-1 4 1 5 2 1 4 1 5-1l12-16c1-1 1-3 1-4l0-18c0-2-2-4-4-4z" fill={color}/>
-    <path d="M20 58l0-28c0-2-2-4-4-4s-4 2-4 4l0 28" stroke={color} strokeWidth="5" strokeLinecap="round"/>
-    <circle cx="16" cy="60" r="3" fill={color}/>
-  </svg>
+const IdosoIcon = ({ size = 28 }) => (
+  <img src="/icons/idoso.png" alt="Idosos" width={size} height={size} style={{ objectFit: 'contain' }} />
 )
 
 const AcamadoIcon = ({ size = 28, color = '#9A7025' }) => (
