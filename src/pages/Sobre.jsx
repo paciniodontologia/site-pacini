@@ -18,9 +18,9 @@ export default function Sobre() {
               </p>
               <p className="mt-4 text-warm-500 leading-relaxed">
                 O consultório tradicional funciona pra maioria das pessoas. Mas não funciona
-                pra um idoso acamado, pra uma criança com Síndrome de Down que entra em pânico
-                num ambiente desconhecido, pra um paciente com Alzheimer que não entende o que
-                está acontecendo. O Dr. Hélcio decidiu ir até essas pessoas.
+                pra um idoso acamado, pra um paciente especial que entra em pânico
+                num ambiente desconhecido, pra quem não consegue colaborar no consultório.
+                O Dr. Hélcio decidiu ir até essas pessoas.
               </p>
             </div>
             <div className="rounded-3xl overflow-hidden shadow-lg shadow-warm-900/10">
@@ -49,7 +49,7 @@ export default function Sobre() {
               </h2>
               <div className="space-y-4 text-lg text-warm-600 leading-relaxed">
                 <p>A maior parte dos dentistas não atende fora do consultório. Não por falta de técnica. Por falta de estrutura, paciência e experiência com o perfil do paciente.</p>
-                <p>Idosos com Parkinson, crianças com autismo, adultos com sequelas de AVC. Cada caso exige uma abordagem diferente. Tempo diferente. Linguagem diferente.</p>
+                <p>Idosos com dificuldade de locomoção, pacientes especiais, adultos com condições neurológicas. Cada caso exige uma abordagem diferente. Tempo diferente. Linguagem diferente.</p>
                 <p>O Dr. Hélcio montou uma estrutura portátil completa justamente pra esses pacientes. O que muda não é só o endereço. É a forma de atender.</p>
               </div>
             </div>

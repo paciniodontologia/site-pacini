@@ -1,60 +1,6 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
-import { WHATSAPP_LINK, IDENTIFICATION_ICONS, HOME_CARE_DATA, FAQ_DATA, DEPOIMENTOS } from '../data'
-import { Accessibility, BedDouble } from 'lucide-react'
-
-const IdosoIcon = ({ size = 28 }) => (
-  <img src="/icons/idoso.png" alt="Idosos" width={size} height={size} style={{ objectFit: 'contain' }} />
-)
-
-const AcamadoIcon = ({ size = 28, color = '#9A7025' }) => (
-  <svg width={size} height={size} viewBox="0 0 64 64" fill="none">
-    <circle cx="12" cy="24" r="6" fill={color}/>
-    <rect x="4" y="32" width="56" height="4" rx="2" fill={color}/>
-    <path d="M18 28h30c2 0 4 2 4 4v0H18v-4z" fill={color} opacity="0.6"/>
-    <line x1="8" y1="36" x2="8" y2="52" stroke={color} strokeWidth="4" strokeLinecap="round"/>
-    <line x1="56" y1="36" x2="56" y2="52" stroke={color} strokeWidth="4" strokeLinecap="round"/>
-    <circle cx="8" cy="54" r="3" fill={color}/>
-    <circle cx="56" cy="54" r="3" fill={color}/>
-  </svg>
-)
-
-const CadeiraIcon = ({ size = 28, color = '#9A7025' }) => (
-  <Accessibility size={size} color={color} strokeWidth={2} />
-)
-
-const DownIcon = ({ size = 28 }) => (
-  <img src="/icons/down.png" alt="Síndrome de Down" width={size} height={size} style={{ objectFit: 'contain' }} />
-)
-
-const AutismoIcon = ({ size = 28 }) => (
-  <img src="/icons/autismo.png" alt="Autismo" width={size} height={size} style={{ objectFit: 'contain' }} />
-)
-
-const PcdIcon = ({ size = 28 }) => (
-  <img src="/icons/pcd.png" alt="PCD" width={size} height={size} style={{ objectFit: 'contain' }} />
-)
-
-const ICON_COMPONENTS = {
-  idoso: IdosoIcon,
-  acamado: AcamadoIcon,
-  cadeirante: CadeiraIcon,
-  down: DownIcon,
-  autismo: AutismoIcon,
-  pcd: PcdIcon,
-}
-
-function IconBadge({ id, label }) {
-  const IconComp = ICON_COMPONENTS[id] || IdosoIcon
-  return (
-    <div className="flex flex-col items-center gap-2.5 group">
-      <div className="w-20 h-20 rounded-2xl bg-gold-50 border border-gold-200 flex items-center justify-center group-hover:bg-gold-100 group-hover:border-gold-300 transition-all duration-300">
-        <IconComp size={36} color="#9A7025" />
-      </div>
-      <span className="text-base text-warm-700 font-body text-center leading-tight font-medium">{label}</span>
-    </div>
-  )
-}
+import { WHATSAPP_LINK, HOME_CARE_DATA, FAQ_DATA, DEPOIMENTOS } from '../data'
 
 function FaqItem({ q, a }) {
   const [open, setOpen] = useState(false)
@@ -119,11 +65,6 @@ export default function Home() {
               <img src="/img/hero-idoso.jpg" alt="Dr. Hélcio atendendo paciente idosa com carinho" className="w-full h-auto object-cover" loading="eager" />
             </div>
           </div>
-          <div className="mt-14 flex flex-wrap gap-5 md:gap-8">
-            {IDENTIFICATION_ICONS.map((icon) => (
-              <IconBadge key={icon.id} {...icon} />
-            ))}
-          </div>
         </div>
       </section>
 
@@ -175,7 +116,7 @@ export default function Home() {
               { icon: 'M20 7h-4V4c0-1.1-.9-2-2-2h-4c-1.1 0-2 .9-2 2v3H4c-1.1 0-2 .9-2 2v11c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V9c0-1.1-.9-2-2-2zM10 4h4v3h-4V4z', title: 'Equipamento completo', desc: 'Mesma capacidade de um consultório fixo' },
               { icon: 'M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10zM9 12l2 2 4-4', title: 'Material esterilizado', desc: 'Autoclave + descartáveis em cada atendimento' },
               { icon: 'M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zm0 18c-4.4 0-8-3.6-8-8s3.6-8 8-8 8 3.6 8 8-3.6 8-8 8zm.5-13H11v6l5.2 3.2.8-1.3-4.5-2.7V7z', title: 'Sem limite de tempo', desc: 'O ritmo é do paciente, não da agenda' },
-              { icon: 'M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z', title: 'Atende quem outros recusam', desc: 'Down, autismo, Alzheimer, acamados' },
+              { icon: 'M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z', title: 'Atende quem outros recusam', desc: 'Pacientes que precisam de atenção diferenciada' },
             ].map((item, i) => (
               <div key={i} className="bg-white rounded-2xl p-7 border border-warm-100 hover:border-gold-200 hover:shadow-md transition-all duration-300 flex flex-col">
                 <div className="w-12 h-12 rounded-xl bg-gold-50 border border-gold-100 flex items-center justify-center mb-5">

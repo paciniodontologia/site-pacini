@@ -23,14 +23,7 @@ export const NAV_LINKS = [
   { label: 'Contato', href: '/contato' },
 ]
 
-export const IDENTIFICATION_ICONS = [
-  { id: 'idoso', label: 'Idosos' },
-  { id: 'acamado', label: 'Acamados' },
-  { id: 'cadeirante', label: 'Cadeirantes' },
-  { id: 'down', label: 'Síndrome de Down' },
-  { id: 'autismo', label: 'Autismo' },
-  { id: 'pcd', label: 'PCD' },
-]
+export const IDENTIFICATION_ICONS = []
 
 export const HOME_CARE_DATA = {
   idosos: {
@@ -44,7 +37,7 @@ export const HOME_CARE_DATA = {
       'Prevenção de pneumonia aspirativa por higiene oral',
       'Atendimento no leito quando necessário',
     ],
-    conditions: 'Alzheimer, Parkinson, AVC, pós-cirúrgico, mobilidade reduzida, fragilidade senil.',
+    conditions: 'Pacientes com dificuldade de locomoção, mobilidade reduzida, pós-cirúrgico, fragilidade senil.',
   },
   especiais: {
     title: 'Pacientes especiais',
@@ -53,11 +46,11 @@ export const HOME_CARE_DATA = {
     details: [
       'Atendimento no ambiente familiar, onde o paciente se sente seguro',
       'Tempo de consulta sem pressa. O ritmo é do paciente',
-      'Experiência com Síndrome de Down, TEA, paralisia cerebral',
-      'Pacientes com Esclerose Múltipla, ELA, sequelas de TCE',
+      'Experiência com pacientes que precisam de atenção diferenciada',
+      'Abordagem adaptada para cada perfil e necessidade',
       'Sedação consciente quando indicada',
     ],
-    conditions: 'Síndrome de Down, TEA (autismo), paralisia cerebral, ELA, esclerose múltipla, AVC, Parkinson, deficiências neurológicas, odontofobia severa.',
+    conditions: 'Pacientes com condições neurológicas, deficiências, dificuldades de locomoção, odontofobia severa e outras necessidades especiais.',
   },
   clinicas: {
     title: 'Clínicas de repouso',
@@ -158,7 +151,7 @@ export const DEPOIMENTOS = [
   {
     nome: 'Roberto S.',
     relacao: 'Filho de paciente',
-    texto: 'Minha mãe tem Alzheimer. No consultório era impossível. Em casa, com o Dr. Hélcio, ela ficou calma. Paciência que outros não tiveram.',
+    texto: 'Minha mãe tem uma condição neurológica e qualquer mudança de ambiente deixa ela agitada. No consultório era impossível. Em casa, com o Dr. Hélcio, ela ficou calma. Paciência que outros não tiveram.',
   },
   {
     nome: 'Fernanda L.',
