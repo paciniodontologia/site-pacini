@@ -7,10 +7,11 @@ export default function Contato() {
 
   const handleSubmit = (e) => {
     e.preventDefault()
-    const msg = encodeURIComponent(
-      `Olá, meu nome é ${form.nome}.\n\nTelefone: ${form.telefone}\n\n${form.mensagem}`
-    )
-    window.open(`https://wa.me/5541985052040?text=${msg}`, '_blank')
+    if (window.__krob) {
+      window.__krob.fire('form_contato')
+    }
+    const goUrl = window.__krob ? window.__krob.goUrl('form_contato') : `https://wa.me/5541985052040`
+    setTimeout(() => { window.open(goUrl, '_blank') }, 100)
     setSent(true)
   }
 
