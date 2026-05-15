@@ -25,13 +25,18 @@
     (function(){
       var T='https://site-pacini.pages.dev',K='krob_trk';
       function trk(){var t=sessionStorage.getItem(K);if(!t){t=crypto.randomUUID();sessionStorage.setItem(K,t)}return t}
+      function send(payload){
+        // Usar fetch com keepalive pra cross-origin (sendBeacon com application/json faz preflight CORS)
+        try{
+          fetch(T+'/tracker',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload),keepalive:true,mode:'cors'}).catch(function(){});
+        }catch(e){
+          // Fallback: sendBeacon com text/plain
+          navigator.sendBeacon(T+'/tracker',new Blob([JSON.stringify(payload)],{type:'text/plain'}));
+        }
+      }
       function fire(label){
-        var eid=crypto.randomUUID();
-        navigator.sendBeacon(T+'/tracker',new Blob([JSON.stringify({
-          event_name:'Lead',event_id:eid,event_time:Math.floor(Date.now()/1000),
-          event_source_url:location.href,user_data:{},
-          custom_data:{button_label:label,trk:trk()}
-        })],{type:'application/json'}));
+        send({event_name:'Lead',event_id:crypto.randomUUID(),event_time:Math.floor(Date.now()/1000),
+          event_source_url:location.href,user_data:{},custom_data:{button_label:label,trk:trk()}});
       }
       function goUrl(label){
         var p=new URLSearchParams({label:label}),h=new URLSearchParams(location.search);
@@ -39,6 +44,10 @@
         return T+'/go/'+trk()+'?'+p.toString();
       }
       document.addEventListener('DOMContentLoaded',function(){
+        // PageView após DOM carregar
+        send({event_name:'PageView',event_id:crypto.randomUUID(),event_time:Math.floor(Date.now()/1000),
+          event_source_url:location.href,user_data:{},custom_data:{}});
+        // Interceptar cliques WhatsApp
         document.addEventListener('click',function(e){
           var a=e.target.closest('a[href*="wa.me"]');
           if(!a)return;
@@ -48,13 +57,7 @@
           setTimeout(function(){window.open(goUrl(label),'_blank')},100);
         });
       });
-      // Expor globalmente pra React usar (form Contato)
-      window.__krob = { fire: fire, goUrl: goUrl };
-      navigator.sendBeacon(T+'/tracker',new Blob([JSON.stringify({
-        event_name:'PageView',event_id:crypto.randomUUID(),
-        event_time:Math.floor(Date.now()/1000),
-        event_source_url:location.href,user_data:{},custom_data:{}
-      })],{type:'application/json'}));
+      window.__krob={fire:fire,goUrl:goUrl};
     })();
     </script>
   </head>
